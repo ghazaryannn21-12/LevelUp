@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business | LESSON UP</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo+Black&display=swap" rel="stylesheet">
+
+<style>
+    h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat', sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* NAVBAR */
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background:#000;
+    padding:15px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    height:50px;
+    width:auto;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00bcd4;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://image2url.com/r2/default/images/1771756665724-01c63f99-4d1f-4863-9593-460c783b4df4.png');
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    padding:20px;
+}
+
+.hero h2{
+    font-family:'Archivo Black', sans-serif;
+    font-size:100px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    max-width:600px;
+    margin-bottom:30px;
+}
+
+/* SERVICES */
+
+.services{
+    padding:80px 10%;
+    text-align:center;
+    background:#fff;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#f9f9f9;
+    padding:30px;
+    flex:1 1 320px;
+    max-width:380px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h4{
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:16px;
+    line-height:1.6;
+}
+
+.card-link{
+    text-decoration:none;
+    color:inherit;
+}
+
+.card-link{
+    display:block;
+    text-decoration:none;
+    color:inherit;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* CONTACT */
+.contact{
+    padding:60px 10%;
+    background:#111;
+    color:#fff;
+    text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+    background:#000;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<a href="index.html">
+<img src="https://image2url.com/r2/default/images/1771758123359-17346083-fe42-4f1c-8099-596700f6e6ad.png" class="logo">
+</a>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="index.html#services">Services</a></li>
+<li><a href="corporate.html">Corporate Projects</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h2>LESSON UP</h2>
+
+<p>
+We provide professional corporate trainings, digital strategy, and development solutions for modern businesses.
+</p>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<div class="cards">
+
+
+<a href="mission.html" class="card card-link">
+
+<h4>Our Mission</h4>
+
+<p>
+Our mission is to support organizational growth by developing the professional and interpersonal skills of employees and leaders.
+In a fast-changing business environment, companies need more than technical expertise. They need teams that communicate clearly, managers who lead with confidence, and workplaces where collaboration and accountability are part of the culture.
+Lesson Up designs structured training programs that help organizations reduce communication gaps, strengthen teamwork, and build leadership capacity. Our goal is long-term behavioral improvement that supports both people and business performance.
+</p>
+<img src="">
+</a>
+
+
+<a href="corporate.html" class="card card-link">
+
+<h4>Corporate Projects</h4>
+
+<p>
+A successful training program begins long before the session itself. Our process starts with understanding the organization’s goals, challenges, and team dynamics. This allows us to define clear learning objectives aligned with business needs.
+During the training, participants engage in practical exercises, discussions, and case-based activities that reflect real workplace situations. This ensures active involvement and relevant learning.
+After the session, we encourage follow-up actions and continued practice, helping teams transfer new skills into daily work. This structured approach ensures that training leads to lasting results.</p>
+<img src="">
+</a>
+
+
+<a href="projects.html" class="card card-link">
+
+<h4>Development Projects</h4>
+
+<p>
+We design and implement development projects that promote professional growth, capacity building, and sustainable impact. In collaboration with NGOs and institutions, we create practical initiatives that empower individuals, strengthen skills, and support long-term development</p>
+<img src="">
+</a>
+
+</div>
+</div>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h3>Կապ մեզ հետ</h3>
+
+<p>Email: lessonup.training@gmail.com</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+© 2026 Lesson Up | All Rights Reserved
+
+</footer>
+
+</body>
+</html>

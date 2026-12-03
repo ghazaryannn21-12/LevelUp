@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corporate | LESSON UP</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo+Black&display=swap" rel="stylesheet">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+
+/*Cards*/
+.card-container {
+  display: flex;          
+  flex-wrap: wrap;        
+  gap: 10px;              
+  justify-content: flex-start; 
+}
+
+.card {
+  width: 200px;          
+  font-size: 12px;
+  padding: 10px;
+}
+
+.card {
+  width: 200px;      
+  padding: 10px;     
+}
+
+.card-header {
+  font-size: 14px;   
+  padding: 5px 10px;
+}
+
+.card-title {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.card-text {
+  font-size: 12px;
+}
+
+.btn {
+  font-size: 11px;
+  padding: 3px 6px;
+}
+
+
+
+/* Navbar */
+nav{
+    background:#000;
+    padding:15px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    height:50px;
+    width:auto;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00bcd4;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://image2url.com/r2/default/images/1771756665724-01c63f99-4d1f-4863-9593-460c783b4df4.png');
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    padding:20px;
+}
+
+.hero h2{
+    font-family: 'Archivo Black', sans-serif;
+    font-size:80px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    max-width:600px;
+    margin-bottom:30px;
+}
+
+/* Blocks Section */
+.blocks{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:50px 10%;
+}
+
+.block{
+    background:#fff;
+    padding:25px;
+    width:300px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.block:hover{
+    transform:translateY(-10px);
+}
+
+/* Contact Section */
+.contact{
+    padding:60px 10%;
+    background:#111;
+    color:#fff;
+    text-align:center;
+}
+
+/* Footer */
+footer{
+    background:#000;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+
+/*քարտի չափեր*/
+
+@media (max-width: 600px) {
+  .card {
+    width: 100%;         /* փոքր էկրանին card-ները լինեն մեկ շարքում */
+  }
+}
+
+
+/* Responsive */
+@media(max-width:768px){
+    .blocks{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero h2{
+        font-size:50px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="index.html">
+        <img src="https://image2url.com/r2/default/images/1771758123359-17346083-fe42-4f1c-8099-596700f6e6ad.png" class="logo">
+    </a>
+
+    <ul>
+        <li><a href="morqur.html">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="corporate.html">Corporate Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="card-container">
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 1</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 2</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+  <div class="card">
+    <h5 class="card-header">Featured</h5>
+    <div class="card-body">
+      <h5 class="card-title">Title 3</h5>
+      <p class="card-text">Some text here.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- CONTACT -->
+<section class="contact">
+    <h3>Կապ մեզ հետ</h3>
+    <p>`Email: lessonup.training@gmail.com</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Lesson Up | All Rights Reserved
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

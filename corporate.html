@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corporate | LESSON UP</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo+Black&display=swap" rel="stylesheet">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+/* Navbar */
+nav{    
+    background:#000;
+    padding:15px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    height:50px;
+    width:auto;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00bcd4;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://image2url.com/r2/default/images/1771756665724-01c63f99-4d1f-4863-9593-460c783b4df4.png');
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    padding:20px;
+}
+
+.hero h2{
+    font-family: 'Archivo Black', sans-serif;
+    font-size:80px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    max-width:600px;
+    margin-bottom:30px;
+}
+
+/* Blocks Section */
+.blocks{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:50px 10%;
+}
+
+.block{
+    background:#fff;
+    padding:25px;
+    width:300px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.block:hover{
+    transform:translateY(-10px);
+}
+
+/* Contact Section */
+.contact{
+    padding:60px 10%;
+    background:#111;
+    color:#fff;
+    text-align:center;
+}
+
+/* Footer */
+footer{
+    background:#000;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .blocks{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero h2{
+        font-size:50px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="index.html">
+        <img src="https://image2url.com/r2/default/images/1771758123359-17346083-fe42-4f1c-8099-596700f6e6ad.png" class="logo">
+    </a>
+
+    <ul>
+        <li><a href="morqur.html">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="corporate.html">Corporate Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Corporate</h2>
+    <p>Empowering businesses with tailored corporate training programs and digital solutions that deliver results.</p>
+</section>
+
+<!-- BLOCKS -->
+<section class="blocks">
+    <div class="block">
+        <h4>Leadership and Team Management</h4>
+        <p>The training is designed for managers and team leaders who want to develop their leadership skills, increase team engagement, and ensure sustainable results.</p>
+    </div>
+    <div class="block">
+        <h4>Communication and Presentation</h4>
+        <p>This training is designed to develop participants’ communication, presentation, and business etiquette skills.</p>
+    </div>
+    <div class="block">
+        <h4>Project Management</h4>
+        <p>This training is designed for project managers and teams who want to deliver projects on time, within budget, and with high quality.</p>
+    </div>
+    <div class="block">
+        <h4>Effective Conflict Management</h4>
+        <p>The  training is designed for employees and managers who deal with workplace tensions, disagreements, and interpersonal challenges.</p>
+    </div>
+    <div class="block">
+        <h4>Effective Presentation and Public Speaking Skills</h4>
+        <p>The training is designed for participants who want to present confidently, create impactful presentations, and clearly convey their ideas to diverse audiences.</p>
+    </div>
+    <div class="block">
+        <h4>Effective HR Management and Team Development</h4>
+        <p>This training is designed for HR professionals and managers involved in recruitment, onboarding, and employee development processes, providing strategies to optimize team performance and growth.</p>
+    </div>
+    <div class="block">
+        <h4>Personal Effectiveness and Stress Management</h4>
+        <p>This training aims to develop participants’ skills in self-organization, time management, and emotional resilience.</p>
+    </div>
+    <div class="block">
+        <h4>Emotional Intelligence (EQ)</h4>
+        <p>This training is designed to enhance participants’ emotional awareness, empathy, and interpersonal skills, enabling them to build stronger relationships and make more effective decisions in professional settings.</p>
+    </div>
+    <div class="block">
+        <h4>Time Management & Productivity</h4>
+        <p>This training helps participants optimize their time, prioritize tasks effectively, and implement strategies to maximize productivity and achieve consistent results.</p>
+    </div>
+</section>
+
+<!-- BOOTSTRAP SLIDER -->
+<div id="corporateCarousel" class="carousel slide carousel-fade w-100 my-5" data-bs-ride="carousel">
+
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#corporateCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#corporateCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#corporateCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner rounded-4 shadow">
+
+    <div class="carousel-item active">
+      <img src="https://assets.bucketlistly.blog/sites/5adf778b6eabcc00190b75b1/content_entry5adf77af6eabcc00190b75b6/6075185986d092000b192d0a/files/best-free-travel-images-main-image-hd-op.webp" class="d-block w-100">
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://media.istockphoto.com/id/1550071750/photo/green-tea-tree-leaves-camellia-sinensis-in-organic-farm-sunlight-fresh-young-tender-bud.jpg?s=612x612&w=0&k=20&c=RC_xD5DY5qPH_hpqeOY1g1pM6bJgGJSssWYjVIvvoLw=" class="d-block w-100">
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/057/068/323/small/single-fresh-red-strawberry-on-table-green-background-food-fruit-sweet-macro-juicy-plant-image-photo.jpg" class="d-block w-100">
+    </div>
+
+  </div>
+
+  <!-- Arrows -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#corporateCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#corporateCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h3>Կապ մեզ հետ</h3>
+    <p>`Email: lessonup.training@gmail.com</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Lesson Up | All Rights Reserved
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
